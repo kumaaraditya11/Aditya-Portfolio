@@ -153,6 +153,8 @@ function App() {
   </div>
 
   <div className="project-grid">
+
+    {/* PROJECT 1 */}
     <div className="project-card">
       <p className="project-number">01 / FEATURED PROJECT</p>
       <h3>Smart Route Finder</h3>
@@ -169,16 +171,26 @@ function App() {
         <span>Algorithms</span>
       </div>
 
-      <a
-        href="https://github.com/kumaaraditya11/Smart-Route-Finder-Pathfinding-Visualizer"
-        target="_blank"
-        rel="noreferrer"
-        className="project-link"
-      >
-        View on GitHub ↗
-      </a>
+      <div className="project-links">
+        <a
+          href="https://github.com/kumaaraditya11/Smart-Route-Finder-Pathfinding-Visualizer"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub ↗
+        </a>
+
+        <a
+          href="https://smart-route-finder-chi.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Live Demo ↗
+        </a>
+      </div>
     </div>
 
+    {/* PROJECT 2 */}
     <div className="project-card">
       <p className="project-number">02 / COURSEWORK</p>
       <h3>React Projects Collection</h3>
@@ -195,37 +207,52 @@ function App() {
         <span>CSS</span>
       </div>
 
-      <a
-        href="https://github.com/kumaaraditya11/FrontEndLabratory_Task"
-        target="_blank"
-        rel="noreferrer"
-        className="project-link"
-      >
-        View on GitHub ↗
-      </a>
+      <div className="project-links">
+        <a
+          href="https://github.com/kumaaraditya11/FrontEndLabratory_Task"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub ↗
+        </a>
+      </div>
     </div>
-  <div className="project-card">
-  <p className="project-number">03 / MUSIC PROJECT</p>
-  <h3>Melody 2.0</h3>
-  <p>
-    A Spotify-inspired music player project focused on creating
-    a music listening experience through a custom-built interface.
-  </p>
 
-  <div className="project-tags">
-    <span>Melody 2.0</span>
-    <span>Music Player</span>
-  </div>
+    {/* PROJECT 3 */}
+    <div className="project-card">
+      <p className="project-number">03 / MUSIC PROJECT</p>
+      <h3>Melody 2.0</h3>
+      <p>
+        A Spotify-inspired music player built using HTML, CSS,
+        and JavaScript, featuring a custom music-listening interface.
+      </p>
 
-  <a
-  href="https://melody-clone.vercel.app/"
-  target="_blank"
-  rel="noreferrer"
-  className="project-link"
->
-  Explore Melody ↗
-</a>
-</div>
+      <div className="project-tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Music Player</span>
+      </div>
+
+      <div className="project-links">
+        <a
+          href="https://github.com/kumaaraditya11/Melody-Spotify-Clone"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub ↗
+        </a>
+
+        <a
+          href="https://melody-clone.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Live Demo ↗
+        </a>
+      </div>
+    </div>
+
   </div>
 </section>
 <section className="contact" id="contact">

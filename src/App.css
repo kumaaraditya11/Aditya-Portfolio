@@ -610,3 +610,20 @@ body {
     text-align: center;
   }
 }
+.project-links {
+  display: flex;
+  gap: 22px;
+  margin-top: auto;
+}
+
+.project-links a {
+  color: #435C45;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.project-links a:hover {
+  color: #B66A50;
+}
